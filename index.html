@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore & Protect Nature</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #2c3e2d;
+      background-color: #f4f7f4;
+    }
+
+    /* Navigation */
+    header {
+      background-color: #1b4332;
+      color: #ffffff;
+      padding: 1rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    nav a {
+      color: #d8f3dc;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffffff;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(rgba(15, 40, 25, 0.6), rgba(15, 40, 25, 0.6)),
+                  url('https://unsplash.com') center/cover no-repeat;
+      height: 75vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #ffffff;
+      padding: 0 20px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      max-width: 800px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin-bottom: 2rem;
+      color: #e9f5db;
+    }
+
+    .btn {
+      background-color: #52b788;
+      color: #ffffff;
+      padding: 0.8rem 1.8rem;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #40916c;
+    }
+   
+    /* Main Content Sections */
+    section {
+      padding: 4rem 8%;
+    }
+
+    h2.section-title {
+      text-align: center;
+      font-size: 2.2rem;
+      margin-bottom: 2.5rem;
+      color: #1b4332;
+    }
+
+    /* Ecosystems Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 1.5rem;
+    }
+
+    .card-content h3 {
+      color: #2d6a4f;
+      margin-bottom: 0.5rem;
+    }
+
+    /* Conservation Banner */
+    .conservation {
+      background-color: #d8f3dc;
+      border-radius: 12px;
+      padding: 3rem;
+      text-align: center;
+    }
+
+    .conservation ul {
+      list-style: none;
+      max-width: 600px;
+      margin: 1.5rem auto 0;
+      text-align: left;
+    }
+
+    .conservation li {
+      background: #ffffff;
+      margin-bottom: 0.8rem;
+      padding: 0.9rem 1.2rem;
+      border-left: 5px solid #2d6a4f;
+      border-radius: 4px;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #1b4332;
+      color: #d8f3dc;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 2.1rem; }
+      header { flex-direction: column; gap: 0.8rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header>
+    <div class="logo">🌿 NATURE</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+	<li><a href="#ecosystems">Ecosystems</a></li>
+        <li><a href="#protect">Protect</a></li>
+	<a href="#preserve">Preserve</a>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h1>Discover the Beauty of the Natural World</h1>
+    <p>From ancient rainforests to deep blue oceans, explore the ecosystems that sustain life on Earth.</p>
+    <a href="#ecosystems" class="btn">Explore Habitats</a>
+  </section>
+
+  <!-- Ecosystems Section -->
+  <section id="ecosystems">
+    <h2 class="section-title">Earth's Major Ecosystems</h2>
+    <div class="grid">
+      <article class="card">
+        <img src="https://mywoodlot.com/images/blog/2025/7.31.25/5-Many-canopy-layers-of-old-growth.jpg">
+        <div class="card-content">
+          <h3>Ancient Forests</h3>
+          <p>Forests absorb billions of tons of carbon dioxide each year and provide shelter to over 80% of terrestrial biodiversity.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://cdn.shopify.com/s/files/1/0583/2880/9623/files/Coral_reef.jpg?v=1685618575">
+        <div class="card-content">
+          <h3>Oceans & Reefs</h3>
+          <p>Covering more than 70% of our planet, oceans regulate global climate and produce over half of the world's oxygen.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://img.freepik.com/premium-photo/swiss-alps-mountains-switzerland-view_928112-3596.jpg">
+        <div class="card-content">
+          <h3>Alpine Mountains</h3>
+          <p>Mountain ranges act as Earth's water towers, supplying fresh water to billions of people living downstream.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Conservation Section -->
+  <section id="protect">
+    <div class="conservation">
+      <h2 class="section-title" style="margin-bottom: 1rem;">How You Can Help</h2>
+      <p>Small daily habits create a lasting positive impact on our environment.</p>
+      <ul>
+        <li><strong>Reduce Single-Use Plastics:</strong> Carry reusable bottles, bags, and containers.</li>
+        <li><strong>Support Local Flora:</strong> Plant native trees and pollinator-friendly gardens.</li>
+        <li><strong>Conserve Energy & Water:</strong> Unplug unused electronics and minimize water waste.</li>
+      </ul>
+    </div>
+  </section>
+
+<section id="preserve">
+    <h2 class="section-title">Protect What You Love</h2>
+    <p style="text-align: center; max-width: 700px; margin: auto;">
+      Every small action counts. Planting trees, reducing plastic waste, and supporting local conservation efforts help ensure future generations can experience the same natural wonders.
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p></p>
+  </footer>
+
+</body>
+</html>
